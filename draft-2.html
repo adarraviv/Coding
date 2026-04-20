@@ -1,0 +1,611 @@
+<style type="text/css">
+  /* resets */
+  #etg_form {
+    -webkit-text-size-adjust: 100%;
+    margin: 0;
+    text-align: left;
+    position: relative;
+    color: #666;
+  }
+
+  #etg_form input,
+  #etg_form select {
+    font-family: inherit;
+    font-size: 100%;
+    line-height: 1.15;
+    margin: 0;
+    outline: none;
+    box-sizing: border-box;
+  }
+
+  #etg_form input {
+    overflow: visible;
+  }
+
+  #etg_form select {
+    text-transform: none;
+  }
+
+  #etg_form label {
+    font-weight: normal;
+  }
+
+  #etg_form input {
+    padding: 0;
+  }
+
+  /* form structure */
+  #etg_form {
+    color: inherit;
+    font-size: inherit;
+  }
+
+  .etg_lbl {
+    margin-bottom: .2em;
+  }
+
+  .etg_x,
+  .etg_xx {
+    clear: both;
+    display: block;
+    height: .5em;
+  }
+
+  .etg_xx {
+    height: 1em;
+  }
+
+  .btn-section {
+    margin-left: .5em
+  }
+
+  .col {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%
+  }
+
+  .col .etg_fld {
+    padding: 10px;
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  @media (max-width:768px) {
+
+    .col {
+      flex-direction: column;
+    }
+  }
+
+  /* submit button */
+  #etg_submitbutton {
+    cursor: pointer;
+    position: relative;
+    display: inline-flex;
+    overflow: hidden;
+    text-decoration: none;
+    border-width: 0px;
+    border-style: solid;
+    border-color: transparent;
+    border-radius: 5rem;
+    direction: ltr;
+    line-height: 2;
+    max-width: 100%;
+    width: auto;
+    display: inline-block;
+    text-align: center;
+    letter-spacing: normal;
+    background-image: linear-gradient(90deg, #f6c100 -34.62%, #f90 -1.64%, #c00 61.9%);
+    text-transform: capitalize;
+    color: #fff !important;
+    font-weight: 600;
+  }
+
+  #etg_submitbutton:not(.etg_submitactive):hover,
+  #etg_submitbutton:not(.etg_submitactive):focus {
+    background: #000;
+    text-decoration: none !important;
+  }
+
+  #etg_submitlabel,
+  #etg_submitprogress span {
+    display: block;
+    padding: 0.65rem 3rem;
+    width: 300px;
+  }
+
+  #etg_submitprogress {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    overflow: hidden;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  .etg_submitactive #etg_submitprogress {
+    background: #eaeaea;
+    animation: etgsubmit 4s infinite;
+  }
+
+  .etg_submitdone #etg_submitprogress {
+    animation: etgdone .2s;
+  }
+
+  #etg_success {
+    opacity: 0;
+    color: #000;
+    padding: .8em 0 .8em 1em;
+    font-style: italic;
+    transition: opacity ease .2s;
+    vertical-align: bottom;
+    display: inline-block;
+  }
+
+  #etg_success.etg_success {
+    opacity: 1;
+  }
+
+  @keyframes etgsubmit {
+    0% {
+      width: 0;
+    }
+
+    10% {
+      width: 30%;
+    }
+
+    50% {
+      width: 100%;
+    }
+  }
+
+  @keyframes etgdone {
+    0% {
+      background: #000;
+    }
+
+    50% {
+      background: #000;
+      width: 100%;
+    }
+
+    100% {
+      background: #000;
+    }
+  }
+
+  /* text inputs and selects */
+  #etg_form input,
+  #etg_form select {
+    border: 1px solid #223548;
+    color: #223548;
+    border-radius: 4px;
+    padding: .5em;
+    width: 100%;
+    background-color: #fff;
+    border: 1px solid #b4b4bc;
+    border-radius: .6rem;
+    color: #000;
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    height: 60px;
+    margin: 0;
+    padding: 1.25rem .65rem;
+    width: 100%;
+  }
+
+  /* checkboxes */
+  .etg_cb {
+    display: flex;
+    box-sizing: border-box;
+  }
+
+  .etg_cb input {
+    margin-right: .5em;
+  }
+
+  .etg_cb input[type="checkbox"] {
+    display: none;
+  }
+
+  .etg_checkbox {
+    height: 1.1em;
+    width: 1.1em;
+    min-width: 1.1em;
+    margin-right: .4em;
+    display: inline-block;
+    border: 1px solid #e9e9e9;
+    position: relative;
+    border-radius: 2px;
+    margin-top: -.07em;
+  }
+
+  .etg_cb:hover .etg_checkbox {
+    border-color: #ccc;
+  }
+
+  .etg_cb input[type="checkbox"]:checked+i {
+    border-color: #ffffff;
+  }
+
+  .etg_cb input[type="checkbox"]:checked+i:before {
+    content: "";
+    position: absolute;
+    height: 1.1em;
+    width: 1.1em;
+    background: #c00;
+  }
+
+  .etg_cb input[type="checkbox"]:checked+i:after {
+    content: "";
+    display: inline-block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: .5em;
+    height: .7em;
+    border: solid 3px #fff;
+    border-left: none;
+    border-top: none;
+    transform: translate(.3em, .1em) rotate(45deg);
+    -ms-transform: translate(.3em, .1em) rotate(45deg);
+    box-sizing: border-box;
+  }
+
+  /* selects */
+  .etg_selectwrap {
+    position: relative;
+  }
+
+  .etg_fld_select select {
+    max-width: 100%;
+    padding: .5em 1.5em .5em .6em;
+    border: none;
+    background-color: transparent;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+  }
+
+  .etg_fld_select select:active,
+  .etg_fld_select select:focus {
+    box-shadow: none;
+  }
+
+  .etg_selectwrap:after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    margin-top: -.3em;
+    right: .5em;
+    width: 0;
+    height: 0;
+    border-left: .5em solid transparent;
+    border-right: .5em solid transparent;
+    border-top: .6em solid #e9e9e9;
+    pointer-events: none;
+  }
+
+  .etg_selectwrap:hover:after {
+    border-top-color: #ccc;
+  }
+
+  /* required fields */
+  .etg_invalidfld,
+  .etg_invalidfld[type="checkbox"]+i {
+    border-color: #d24c4e !important;
+  }
+
+  .etg_req {
+    font-size: 1.2em;
+    line-height: .5em;
+  }
+
+  .etg_req.etg_invalidfld {
+    color: #d24c4e;
+  }
+
+  .etg_hp_fld {
+    display: none;
+  }
+</style>
+<form name="etg_form" id="etg_form" action="" method="post">
+  <input type="hidden" name="espFormID" value="6"><input type="hidden" name="x_etgpkey" value="[[partner_partnerkey]]">
+  <input id="exmachina" type="text" name="ex_machina" value="" style="display:none !important" tabindex="-1" autocomplete="off">
+  <div class="col">
+    <div class="etg_fld">
+      <input type="text" name="x_firstname" maxlength="100" value="" placeholder="First Name*">
+      <div data-lastpass-icon-root="" style="position: relative !important; height: 0px !important; width: 0px !important; float: left !important;"></div>
+    </div>
+
+    <div class="etg_fld">
+      <input type="text" name="x_lastname" maxlength="100" value="" placeholder="Last Name*">
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="etg_fld">
+      <input type="text" name="x_phone" maxlength="100" value="" placeholder="Phone*">
+    </div>
+
+    <div class="etg_fld">
+      <input type="text" name="x_companyname" maxlength="250" value="" placeholder="Company Name*">
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="etg_fld">
+      <input type="text" name="x_emailaddress" maxlength="250" value="" placeholder="Email*">
+    </div>
+    <div class="etg_fld etg_fld_select"> <label class="etg_text">
+        <div class="etg_selectwrap"> 
+            <select id="state" name="state" class="etg_field">
+                <option value="" selected disabled>Select a State</option>
+                <option value="Alabama">Alabama</option>
+                <option value="Alaska">Alaska</option>
+                <option value="Arizona">Arizona</option>
+                <option value="Arkansas">Arkansas</option>
+                <option value="California">California</option>
+                <option value="Colorado">Colorado</option>
+                <option value="Connecticut">Connecticut</option>
+                <option value="Delaware">Delaware</option>
+                <option value="District of Columbia">District of Columbia</option>
+                <option value="Florida">Florida</option>
+                <option value="Georgia">Georgia</option>
+                <option value="Hawaii">Hawaii</option>
+                <option value="Idaho">Idaho</option>
+                <option value="Illinois">Illinois</option>
+                <option value="Indiana">Indiana</option>
+                <option value="Iowa">Iowa</option>
+                <option value="Kansas">Kansas</option>
+                <option value="Kentucky">Kentucky</option>
+                <option value="Louisiana">Louisiana</option>
+                <option value="Maine">Maine</option>
+                <option value="Maryland">Maryland</option>
+                <option value="Massachusetts">Massachusetts</option>
+                <option value="Michigan">Michigan</option>
+                <option value="Minnesota">Minnesota</option>
+                <option value="Mississippi">Mississippi</option>
+                <option value="Missouri">Missouri</option>
+                <option value="Montana">Montana</option>
+                <option value="Nebraska">Nebraska</option>
+                <option value="Nevada">Nevada</option>
+                <option value="New Hampshire">New Hampshire</option>
+                <option value="New Jersey">New Jersey</option>
+                <option value="New Mexico">New Mexico</option>
+                <option value="New York">New York</option>
+                <option value="North Carolina">North Carolina</option>
+                <option value="North Dakota">North Dakota</option>
+                <option value="Ohio">Ohio</option>
+                <option value="Oklahoma">Oklahoma</option>
+                <option value="Oregon">Oregon</option>
+                <option value="Pennsylvania">Pennsylvania</option>
+                <option value="Rhode Island">Rhode Island</option>
+                <option value="South Carolina">South Carolina</option>
+                <option value="South Dakota">South Dakota</option>
+                <option value="Tennessee">Tennessee</option>
+                <option value="Texas">Texas</option>
+                <option value="Utah">Utah</option>
+                <option value="Vermont">Vermont</option>
+                <option value="Virginia">Virginia</option>
+                <option value="Washington">Washington</option>
+                <option value="West Virginia">West Virginia</option>
+                <option value="Wisconsin">Wisconsin</option>
+                <option value="Wyoming">Wyoming</option>
+            </select>
+        </div>
+        <div class="etg_x"></div>
+    </div>
+  </div>
+  <div class="etg_hp_fld" style="display: none;">
+    <label> Email <input type="text" name="x_email" value="" style="display: none;"></label>
+  </div>
+  <div class="btn-section">
+    <div class="etg_xx"></div>
+    <a href="#" id="etg_submitbutton"><span id="etg_submitlabel">Submit</span><span id="etg_submitprogress"><span>Submit</span></span></a>
+    <span id="etg_success">Submitted</span>
+  </div>
+</form>
+
+<script type="text/javascript">
+  var _etgf = {
+    f: document.etg_form,
+    sb: document.getElementById('etg_submitbutton'),
+    fl: 0,
+    a: 0,
+    init: function() {
+      _etgf.addevt(_etgf.sb, 'click', function(e) {
+        e.preventDefault();
+        _etgf.fs();
+      });
+    },
+    fv: function(sf) {
+      let err = [],
+        red = [];
+      if (_etgf.empty(_etgf.fldval('x_firstname'))) {
+        err.push('First Name is required.');
+        red.push('x_firstname');
+      }
+      if (_etgf.empty(_etgf.fldval('x_lastname'))) {
+        err.push('Last Name is required.');
+        red.push('x_lastname');
+      }
+      if (_etgf.empty(_etgf.fldval('x_emailaddress'))) {
+        err.push('Email is required.');
+        red.push('x_emailaddress');
+      } else {
+        if (!_etgf.valid(_etgf.fldval('x_emailaddress'))) {
+          err.push('Email is invalid.');
+          red.push('x_emailaddress');
+        } else if (_etgf.fldval('x_emailaddress').includes('outlook') || _etgf.fldval('x_emailaddress').includes('yahoo') || _etgf.fldval('x_emailaddress').includes('hotmail') || _etgf.fldval('x_emailaddress').includes('gmail')) {
+          err.push('Email cannot be from @outlook, @yahoo, @gmail, or @hotmail.');
+          red.push('x_emailaddress');
+        }
+      }
+      if (_etgf.empty(_etgf.fldval('x_companyname'))) {
+        err.push('Company is required.');
+        red.push('x_companyname');
+      }
+      if (_etgf.empty(_etgf.fldval('x_phone'))) {
+        err.push('Phone is required.');
+        red.push('x_phone');
+      }
+      let fu = document.getElementsByTagName('input');
+      for (var i = 0; i < fu.length; i++) {
+        _etgf.rmvcls(fu[i], 'etg_invalidfld');
+      }
+      let fi = document.getElementsByTagName('span');
+      for (var i = 0; i < fi.length; i++) {
+        _etgf.rmvcls(fi[i], 'etg_invalidfld');
+      }
+      if (!_etgf.empty(_etgf.fldval('ex_machina'))) {
+        window.location.href = "https://ww2.etrigue.com/thank-you-for-your-interest";
+      } else if (err.length) {
+        if (red.length) {
+          for (var fld = red.length - 1; fld >= 0; fld--) {
+            let f = document.getElementsByName(red[fld]);
+            for (var i = 0; i < f.length; i++) {
+              _etgf.addcls(f[i], 'etg_invalidfld');
+            }
+            let u = document.querySelectorAll('[data-field="' + red[fld] + '"]');
+            for (var i = 0; i < u.length; i++) {
+              _etgf.addcls(u[i], 'etg_invalidfld');
+            }
+          }
+        }
+        if (sf) {
+          if (!_etgf.fl) {
+            _etgf.listen();
+          }
+          _etgf.errmsg('- ' + err.join('\n- '));
+        }
+      } else {
+        if (sf) {
+          return true;
+        }
+      }
+    },
+    fs: function() {
+      _etgf.rmvcls(document.getElementById('etg_success'), 'etg_success');
+      if (!_etgf.a) {
+        if (_etgf.fv(1)) {
+          _etgf.a = 1;
+          _etgf.addcls(_etgf.sb, 'etg_submitactive');
+          let ef = new EtrigueForm(1717);
+          ef.submitClassic('etg_form', function(dat) {
+            _etgf.rmvcls(_etgf.sb, 'etg_submitactive');
+            _etgf.addcls(_etgf.sb, 'etg_submitdone');
+            if (dat.err) {
+              console.log('%c\u26a0 An error occurred while trying to submit the form.', 'border:1px solid #e00;background:#fee;color:#e44;padding:10px;border-radius:4px;');
+              _etgf.rstbtn(0);
+              return;
+            }
+            if (dat.thankYouPage) {
+              if (dat.repost) {
+                _etgf.f.action = dat.thankYouPage;
+                _etgf.f.submit();
+              } else {
+                window.location = dat.thankYouPage;
+              }
+            } else {
+              _etgf.f.reset();
+            }
+            _etgf.rstbtn(1);
+          });
+        }
+      }
+    },
+    errmsg: function(m) {
+      setTimeout(function() {
+        alert(m);
+      }, 100);
+    },
+    listen: function() {
+      _etgf.fl = 1;
+      let flds = document.getElementsByTagName('input');
+      for (var i = 0; i < flds.length; i++) {
+        flds[i].addEventListener('input', function() {
+          _etgf.fv(0)
+        });
+      }
+    },
+    fldval: function(f) {
+      return _etgf.f[f].value;
+    },
+    setval: function(fn, v) {
+      _etgf.f[fn].value = v;
+    },
+    addevt: function(e, v, f) {
+      if (e.attachEvent) {
+        return e.attachEvent('on' + v, f);
+      } else {
+        return e.addEventListener(v, f, false);
+      }
+    },
+    rstbtn: function(s) {
+      setTimeout(function() {
+        if (s) {
+          _etgf.addcls(document.getElementById('etg_success'), 'etg_success');
+        }
+        _etgf.rmvcls(_etgf.sb, 'etg_submitdone');
+      }, 200);
+      _etgf.a = 0;
+    },
+    trimst: function(a) {
+      a = a.replace(/^\s+/, "");
+      for (var b = a.length - 1; b >= 0; b--) {
+        if (/\S/.test(a.charAt(b))) {
+          a = a.substring(0, b + 1);
+          break;
+        }
+      }
+      return a;
+    },
+    hascls: function(e, n) {
+      if (e.classList) {
+        return e.classList.contains(n);
+      } else {
+        return !!e.className.match(new RegExp('(\\s|^)' + n + '(\\s|$)'));
+      }
+    },
+    addcls: function(e, n) {
+      if (e.classList) {
+        e.classList.add(n);
+      } else if (!_etgf.hascls(e, n)) {
+        e.className += ' ' + n;
+      }
+    },
+    rmvcls: function(e, n) {
+      if (e.classList) {
+        e.classList.remove(n);
+      } else if (_etgf.hascls(e, n)) {
+        let x = new RegExp('(\\s|^)' + n + '(\\s|$)');
+        e.className = e.className.replace(x, ' ');
+      }
+    },
+    ischkd: function(a) {
+      let b = document.getElementsByName(a);
+      for (var i = 0; i < b.length; i++) {
+        if (b[i].checked) {
+          return true;
+        }
+      }
+    },
+    isint: function(a) {
+      return parseFloat(a) != parseInt(a) || isNaN(a) ? !1 : !0;
+    },
+    empty: function(a) {
+      return a ? (a = _etgf.trimst(a), 0 === a.length) : !0;
+    },
+    valid: function(a) {
+      let b = /^([a-zA-Z0-9]+[a-zA-Z0-9_\-\.]*\@([a-zA-Z0-9]+[a-zA-Z0-9\_-]*\.)+[a-zA-Z0-9]+)$/;
+      return b.test(a) ? !0 : !1;
+    }
+  };
+  _etgf.init();
+</script>

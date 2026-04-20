@@ -1,0 +1,74 @@
+<style>
+  @font-face {
+    font-family: "ShopifySans";
+    src: url("https://cdn.shopify.com/shopify-marketing_assets/static/ShopifySans--regular.woff2") format("woff2");
+    font-style: normal;
+    font-weight: normal;
+    font-display: swap
+  }
+
+  @font-face {
+    font-family: "ShopifySans";
+    src: url("https://cdn.shopify.com/shopify-marketing_assets/static/ShopifySans--extrabold.woff2") format("woff2");
+    font-style: normal;
+    font-weight: bold;
+    font-display: swap
+  }
+
+  @font-face {
+    font-family: "GraphikXXXCondensed";
+    src: url("https://cdn.shopify.com/shopify-marketing_assets/static/GraphikXXXCondensed--semibold.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap
+  }
+
+  *,
+  body {
+    font-family: ShopifySans, Helvetica, Arial, Lucida Grande, sans-serif !important;
+  }
+
+  a {
+    font-weight: bold !important;
+  }
+
+  a:hover,
+  a:focus {
+    color: #405edd !important;
+    text-decoration-line: none !important;
+  }
+
+  table.button_block a:hover {
+    background: #405edd !important;
+  }
+
+  .row.row-2 {
+    background-position: right center !important;
+  }
+
+  .row-5 .row-content>tbody>tr {
+    display: flex !important;
+  }
+
+  .row-5 td.column {
+    border-radius: 16px !important;
+    background-color: #ffffff !important;
+    width: calc(100% - 20px) !important;
+    margin: 10px !important;
+    box-shadow: rgb(255, 255, 255) 0px 0px 0px 0px, rgba(0, 0, 0, 0.2) 0px 0px 0px 0px, rgba(24, 24, 27, 0.08) 0px 8px 48px 0px, rgba(24, 24, 27, 0.04) 0px 4px 8px 0px, rgba(24, 24, 27, 0.25) 0px 0px 2px 0px !important;
+  }
+
+  @media(max-width:920px) {
+    .row-5 .row-content>tbody>tr {
+      flex-direction: column !important;
+    }
+  }
+  
+  td div div p span p {
+    margin-top: 0 !important;
+}
+
+td div div p br {
+    display: none !important;
+}
+</style>

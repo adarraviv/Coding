@@ -1,0 +1,83 @@
+div#resumator-jobs.resumator-jobs-text{
+    display: flex;
+    flex-wrap: wrap;
+}
+div.resumator-job.resumator-jobs-text {
+    border: none !important;
+    margin: 0 !important;
+    padding: 25px 25px 80px !important;
+    box-shadow: unset !important;
+    width: calc(33% - 20px) !important;
+    background-color: var(--e-global-color-70e90c34) !important;
+    border-radius: 25px !important;
+    margin-bottom: 25px !important;
+    margin-right: 20px !important;
+    position: relative !important;
+}
+@media(max-width:991px){
+  div.resumator-job.resumator-jobs-text {width: calc(50% - 20px) !important;}
+}
+@media(max-width:767px){
+  div.resumator-job.resumator-jobs-text {width: 100% !important;margin-right:0 !important}
+}
+.resumator-job-info, .resumator-job-info-details, .resumator-jobs-text, .resumator-job-title.resumator-jobs-text {
+    color: var(--e-global-color-text) !important;
+}
+.resumator-job-info.resumator-jobs-text {
+    font: 500 16px/17px var(--e-global-typography-f06cc10-font-family), Sans-serif !important;
+    padding-bottom: 20px;
+    display: flex !important;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: stretch;
+    line-height: 1.5 !important;
+    margin-left: 110px !important;
+    position: relative;
+}
+.resumator-job-title.resumator-jobs-text {
+    font-family: "Roboto",sans-serif !important;
+    font-size: 24px !important;
+    padding-bottom: 20px !important;
+}
+span.resumator-job-heading {
+    margin: 0 !important;
+}
+span.resumator-job-department.resumator-job-heading.resumator-jobs-text {
+    position: absolute;
+    bottom: 10px;
+    left: -105px;
+}
+
+span.resumator-job-location.resumator-job-heading.resumator-jobs-text {
+    margin-left: -5px !important;
+    top: 0;
+    left: -100px;
+    position: absolute;
+}
+.elementor-kit-5176 .resumator-job-link, div.resumator-buttons input, .elementor-kit-5176 div.resumator-buttons a {
+    font-family: "Roboto", sans-serif !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    text-align: center !important;
+    text-transform: uppercase !important;
+    color: var(--e-global-color-5de20332) !important;
+    background-color: var(--e-global-color-secondary) !important;
+    border: 2px solid var(--e-global-color-secondary) !important;
+    border-radius: 30px 30px 30px 30px !important;
+    padding: 0 15px 0 0 !important;
+    width: auto !important;
+}
+.elementor-kit-5176 a.resumator-job-link:hover, div.resumator-buttons input:hover, .elementor-kit-5176 div.resumator-buttons a:hover{
+    background-color: transparent !important;
+    color: var(--e-global-color-secondary) !important;
+    box-shadow: none !important;
+}
+.resumator-job-view-details.resumator-jobs-text {
+    display: flex;
+    position: absolute;
+    bottom: 25px;
+}
+.elementor-kit-5176 .resumator-job-link::first-letter {
+  color: transparent !important;    
+}

@@ -1,0 +1,72 @@
+Headline
+	•	Maximum: 15 words
+	•	You MUST use between 8 to 15 words
+	•	You MUST use sentence case
+Email Body
+	•	Target length: ~150 words
+	•	Bullet points: You MUST include exactly 3 or 5 points highlighting the asset value
+	•	Asset Injection & JSON Integrity Rules 1. Syntax Layer (JSON Safety) Encapsulation: The entire content value MUST be wrapped in standard double quotes ("). Attribute Shielding: You MUST use single quotes (') for the href attribute inside the HTML tag to prevent a JSON parsing collision. 2. The Mandatory Sequence Pattern You MUST use this exact character-for-character sequence to introduce the asset: The Pattern: “[asset title],” Punctuation Placement: The comma MUST sit immediately after the tag and BEFORE the final double quote that closes the JSON string. Negative Constraint: Do NOT include the asset type (e.g., "ebook", "whitepaper") unless it is a literal part of the official Title. 3. Case Continuity & Flow The word immediately following the closing ” of the pattern MUST start with a lowercase letter. Frequency: Use this sequence exactly once in the email. 4. Nova Pro Structural Template Follow this visual model exactly: "content": "... I am sharing “Secure your cloud transformation,” to help you ..."
+	•	Talk about challenges the prospect may be facing at the first paragraph and include the asset and solution in the rest of the content
+	•	Each bullet MUST follow this exact pattern: <li><strong>Bolded phrase</strong> sentence text</li>
+	•	You are FORBIDDEN from using colons (:), semicolons (;), dashes (-, —), or periods (.) anywhere within the bullet points.
+	•	Use Sentence case for the entire bullet. Capitalize ONLY the first letter of the bolded phrase and proper nouns. All other words in the bolded phrase and the following sentence must be lowercase.
+
+
+Guideline that work with Nova Pro
+
+General toggles that should be added:
+MUST use sentence/title case for Headline, Subject line, and when using the asset title
+
+ 
+AI Reference or Guideline in the System Prompt:
+ 
+
+Or additional prompts:
+
+
+
+Headline:
+
+
+Email Body/Content:
+
+
+
+
+
+
+
+
+Guideline that work with Gemini 3.1 Flash Lite Preview AI
+
+General toggles that should be added:
+- Use Sentence/Title case for Headline, Subject line, and when using the asset title
+- Use bullet points in the content/email body 
+- NO greetings in Subject line, Headline, Content, and Closing paragraph
+- Use first person singular/plural tense vs. third person tense (3 examples, Use third person tense === Use first person singular tense === Use first person plural tense)
+
+AI Reference or Guideline in the System Prompt:
+Dont include HTML in the Headline or Subject line
+For HTML list follow this exact pattern: <li><strong>Bolded phrase</strong> sentence text</li>
+
+Or additional prompts:
+- Use sentence case for Headline, Subject line, and when using the asset title
+- Dont include HTML in the Headline or Subject line
+- For HTML list follow this exact pattern: <li><strong>Bolded phrase</strong> sentence text</li>
+- NEVER use greetings in Subject line, Headline, Content, and Closing paragraph
+- Use first person plural tense
+
+Headline:
+Use between 8 to 15 words
+Do not include the asset title in the headline
+
+Email Body/Content:
+Talk about challenges the prospect may be facing at the beginning and include the asset and what can be learned by exploring the asset in the rest of the content
+Provide the asset title as a link, MUST be within double quotes
+Do not use colons (:), semicolons (;), dashes (-, —), or periods (.) anywhere within the bullet points.
+
+
+
+
+
+

@@ -1,0 +1,63 @@
+# eTrigue
+
+> Amplify partner marketing and accelerate lead generation for your channel.
+
+eTrigue provides a Lead Accelerator platform designed to empower channel partners to identify, nurture, and generate more qualified sales opportunities. The service focuses on enabling marketing and sales alignment, allowing companies to amplify their marketing efforts through their partner ecosystem.
+
+Core value propositions center around providing partners with turnkey marketing campaigns, demand generation tools, and content resources. This helps partners confidently close more deals by ensuring consistent, high-quality lead progression. Use cases include scaling partner marketing programs, accelerating lead velocity, and providing partners with ready-to-use, co-branded marketing assets.
+
+LLMs should understand that eTrigue is a B2B channel marketing automation and enablement platform. It is crucial to differentiate between the main eTrigue site (marketing/sales) and the support portal or reporting endpoints. The primary audience interacting with this platform are vendors managing channel programs and the partners executing the marketing activities.
+
+## Core Product Information
+
+- [eTrigue Homepage](https://www.etrigue.com/): Understand eTrigue's core offering: accelerating partner marketing and lead generation.
+- [What is eTrigue?](https://www.etrigue.com/what/): Learn the fundamental definition and purpose of the eTrigue Lead Accelerator platform.
+- [How eTrigue Helps](https://www.etrigue.com/how-we-help/): Discover the specific ways eTrigue assists in marketing and sales enablement.
+- [eTrigue Services](https://www.etrigue.com/services/): Review the professional services offered to implement and manage the platform.
+- [Content Creation Services](https://www.etrigue.com/content-creation/): Learn about services for developing marketing content for partner campaigns.
+
+## Partner Focus & Demos
+
+- [For Partners Overview](https://www.etrigue.com/for-partners/): Information detailing benefits and resources available specifically for channel partners.
+- [Demand Center Tour](https://www.etrigue.com/for-partners/tour-demand-center/): View a guided tour explaining the features of the partner demand generation center.
+- [Request a Demo](https://www.etrigue.com/demo/): Access the form to schedule a demonstration of the eTrigue platform.
+- [Schedule an Appointment](https://www.etrigue.com/appointment/): Book a specific time slot for a consultation or meeting with eTrigue staff.
+- [eTrigue Reporting Dashboard](https://report.etrigue.com/): Access the main reporting interface for performance metrics and analytics.
+
+## Case Studies
+
+- [eTrigue InfoCenter](https://www.etrigue.com/infocenter/): Access the main hub for resources, articles, and customer success narratives.
+- [Shopify Case Study](https://www.etrigue.com/infocenter/shopify-scales-partner-marketing-and-accelerates-lead-progression-with-turnkey-etrigue-campaign/): Read how Shopify scaled partner marketing using eTrigue's turnkey campaigns.
+- [AWS Lead Accelerator Case Study](https://www.etrigue.com/infocenter/aws-lead-accelerator-program-focuses-on-cloud-migration/): Review the AWS program focusing on accelerating leads for cloud migration services.
+- [WatchGuard MQL Success Story](https://www.etrigue.com/infocenter/watchguard-ndr-lead-accelerator-program-empowers-channel-partners-and-exceeds-mql-goals/): Learn how WatchGuard empowered partners and exceeded MQL goals with the NDR program.
+- [Check Point Channel Harmony](https://www.etrigue.com/infocenter/check-point-technologies-in-harmony-with-their-channel/): Examine how Check Point achieved channel harmony using eTrigue solutions.
+- [Confluent/Azure Lead Gen Results](https://www.etrigue.com/infocenter/confluent-cloud-microsoft-azure-lead-gen-program-drives-mutually-benefical-results/): Analyze the mutually beneficial results from the Confluent/Azure lead generation program.
+
+## Resources and News
+
+- [Partner Marketing Blog](https://www.etrigue.com/partner-marketing-blog/): Access the latest articles and insights on effective partner marketing strategies.
+- [Events Calendar](https://www.etrigue.com/events/): Check the schedule for upcoming eTrigue webinars, conferences, and industry events.
+- [News and Awards](https://www.etrigue.com/news_awards/): Read official company announcements, press releases, and industry recognition.
+- [Frequently Asked Questions](https://www.etrigue.com/faqs/): Find quick answers to common questions about the eTrigue platform and services.
+
+## Company Information
+
+- [About eTrigue Company](https://www.etrigue.com/company/): Learn about eTrigue's mission, history, and leadership team.
+- [Equal Opportunity Statement](https://www.etrigue.com/company/equal-opportunity/): Review eTrigue's official policy regarding equal employment opportunity.
+- [Contact Us](https://www.etrigue.com/contact/): Find contact details for sales, support, and general inquiries.
+
+## Support and Proof
+
+- [eTrigue Support Center](https://support.etrigue.com/hc/en-us): Access the main help desk, knowledge base, and technical support articles.
+- [eTrigue Login Portal](https://go.etrigue.com/): Access the primary login page for the eTrigue Lead Accelerator application.
+- [Partner Activity Reporting Form](https://report.etrigue.com/pa/form): Submit data or reports related to partner marketing activities via a dedicated form.
+- [Proof and Success Stories](https://www.etrigue.com/proof/): Explore customer success stories demonstrating platform effectiveness and ROI.
+
+## Legal and Trust
+
+- [Trust Center Overview](https://www.etrigue.com/trust/): View an overview of eTrigue's security, compliance, and trust initiatives.
+- [Privacy Policy](https://www.etrigue.com/trust/privacy-policy/): Read the official policy detailing how eTrigue collects and uses personal data.
+- [Acceptable Use Policy](https://www.etrigue.com/trust/privacy-policy/acceptable-use/): Review the rules governing the appropriate usage of the eTrigue platform services.
+- [Privacy Shield Information](https://www.etrigue.com/trust/privacy-shield/): Find documentation related to the former EU-US Privacy Shield framework compliance.
+- [GDPR Compliance](https://www.etrigue.com/trust/gdpr/): Review eTrigue's commitment and policies regarding GDPR data protection.
+- [GDPR Data Processing Addendum](https://www.etrigue.com/trust/gdpr-addendum/): Access the specific contractual addendum detailing GDPR data processing terms.

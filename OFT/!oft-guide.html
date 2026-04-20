@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/4.2.0/normalize.min.css" rel="stylesheet" />
+  <style>
+    xmp {
+      overflow: scroll;
+    }
+    hr {
+      border-style: solid;
+      border-bottom: 0;
+      border-color: #bebebe;
+    }
+  </style>
+</head>
+<body style="padding:40">
+  <div class="container" style="width:1000px;margin-right:auto;margin-left:auto;padding-bottom:40px;">
+    
+    <!-- Adding subheader to OFT if available -->
+    <h2>1. Adding preheader text to email if one is available.</h2>
+    <h3>Add this code right after the &lt;tbody&gt; tag:</h3>
+    <xmp>
+      <tr>
+        <td bgcolor="#ffffff"><!-- HIDDEN PREHEADER TEXT -->
+        <div style="display: none; font-size: 1px; color: #fefefe; line-height: 1px; font-family: Arial, Helvetica, sans-serif; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden;">Preheader message goes here</div>
+        </td>
+      </tr>
+    </xmp>
+
+    <br>
+    <hr>
+    <br>
+
+    <!-- Fixing buttons on eTrigue emails -->
+    <h2>2. Replacing a button from an eTrigue email to create an OFT</h2>
+
+    <h3>Copy this table from &lt;table&gt; to &lt;/table&gt;</h3>
+    <ul>
+      <li>Replace https://google.com with your event link</li>
+      <li>Change the bgcolor hex number with the one shown on the eTrigue email</li>
+      <li>Adjust padding on the first &lt;td&gt; tag. In this example we're adding 10px to the top and zero to the left.</li>
+      <li>Adjust the width of the button. In this example, it's set at 200px ( width="200" )</li>
+    </ul>
+    <xmp>
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-spacing: 0; border-collapse: collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;">
+        <tbody>
+          <tr>
+            <td style="padding-top:10px;padding-left: 0px;">
+              <table align="left" border="0" cellpadding="0" cellspacing="0">
+                <tbody>
+                  <tr>
+                    <td align="center" bgcolor="#da531d" style="padding: 12px 40px 12px 40px" width="200">
+                      <a href="https://google.com" style="font-size: 16px; font-family:Arial, sans-serif; font-weight: normal; color: #ffffff; text-decoration: none; display: inline-block;" target="_blank">SIGN UP NOW</a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </xmp>
+
+    <p>The above code will create this button:</p>
+
+    <table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-spacing: 0; border-collapse: collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;">
+      <tbody>
+        <tr>
+          <td style="padding-top:10px;padding-left: 0px;padding-bottom:20px;">
+            <table align="left" border="0" cellpadding="0" cellspacing="0">
+              <tbody>
+                <tr>
+                  <td align="center" bgcolor="#da531d" style="padding: 12px 40px 12px 40px" width="200">
+                    <a href="https://google.com" style="font-size: 16px; font-family:Arial, sans-serif; font-weight: normal; color: #ffffff; text-decoration: none; display: inline-block;" target="_blank">SIGN UP NOW</a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <br>
+    <hr>
+    <br>
+
+    <h2>3. Fixing stretched images.</h2>
+    <ul>
+      <li>Open the email on your browser</li>
+      <li>Right click on an image. Take note of the height and width.</li>
+      <li>Look for the image on the source code. Add the height attribute right next to the width attribute. In this example, it's 145px ( width="145") </li>
+    </ul>
+
+    <p>Without the height attribute</p>
+    <xmp>
+      <div align="left" class="img-container left  autowidth  " style="padding-right: 0px;  padding-left: 10px;">
+        <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px;line-height:0px;"><td style="padding-right: 0px; padding-left: 10px;" align="left"><![endif]-->
+        <img class="left  autowidth " align="left" border="0" src="https://go.netgainit.com/clients/netgain/uploads/editor_images/dd2f367e-4730-451c-9fd8-df8af22f87ad.jpg" alt="Nigel Taylor" title="Nigel Taylor" style="outline: none;text-decoration: none;-ms-interpolation-mode: bicubic;clear: both;display: block !important;border: 0;height: auto;float: none;width: 100%;max-width: 145px" width="145" />
+        <!--[if mso]></td></tr></table><![endif]-->
+      </div>
+    </xmp>
+
+    <p>After adding the height attribute</p>
+
+    <xmp>
+      <div align="left" class="img-container left  autowidth  " style="padding-right: 0px;  padding-left: 10px;">
+        <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px;line-height:0px;"><td style="padding-right: 0px; padding-left: 10px;" align="left"><![endif]-->
+        <img class="left  autowidth " align="left" border="0" src="https://go.netgainit.com/clients/netgain/uploads/editor_images/dd2f367e-4730-451c-9fd8-df8af22f87ad.jpg" alt="Nigel Taylor" title="Nigel Taylor" style="outline: none;text-decoration: none;-ms-interpolation-mode: bicubic;clear: both;display: block !important;border: 0;height: auto;float: none;width: 100%;max-width: 145px" width="145" height="145"/>
+        <!--[if mso]></td></tr></table><![endif]-->
+      </div>
+    </xmp>
+
+    <br>
+    <hr>
+    <br>
+
+    <h2>4. Remove the unsubscribe line.</h2>
+
+    <p>Remove this part.</p>
+
+    <xmp>
+      <p style="margin: 0;font-size: 14px;line-height: 17px;text-align: center"><span style="color: rgb(255, 255, 255); font-size: 12px; line-height: 14px;">Update your <a style="color:#0068A5" href="[[Subscription Link]]" target="_blank" rel="noopener">subscription preferences</a>.</span></p>
+    </xmp>
+
+  </div>
+</body>
+</html>

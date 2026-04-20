@@ -1,0 +1,5 @@
+{
+    "liveServer.settings.port": 5501,
+    "snyk.advanced.autoSelectOrganization": true,
+    "livePreview.defaultPreviewPath": "/draft-1.html"
+}

@@ -1,0 +1,185 @@
+<script>
+  $(document).on("scroll", function() {
+    var pageTop = $(document).scrollTop();
+    var pageBottom = pageTop + $(window).height();
+
+    //Slide Up Animation for all sections
+    var titles = $(".slide-up");
+    for (var i = 0; i < titles.length; i++) {
+        var title = titles[i];
+        if ($(title).position().top < pageBottom) {
+            $(title).addClass("visible");
+            if ($(title).find(`p`)) {
+                var paragraphs = $(title).find(`p`);
+                for (var j = 0; j < paragraphs.length; j++) {
+                    var para = paragraphs[j];
+                    $(para).css("animation", `2s fadeIn ${(j * .5) + .25}s forwards`);
+                }
+            }
+            if ($(title).find(`.highlight`)) {
+                var highlights = $(title).find(`.highlight`);
+                for (var k = 0; k < highlights.length; k++) {
+                    var HL = highlights[k];
+                    $(HL).css("animation", `5s highlightAnim ${(k * .5) + .25}s 1 normal forwards`);
+                }
+            }
+            if ($(title).find(`.legacy-chart`)) {
+                var legacyVs = $(title).find(`.legacy-chart td .visible`);
+                var legacyHs = $(title).find(`.legacy-chart td .hidden`);
+                for (var l = 0; l < legacyVs.length; l++) {
+                    var legacyV = legacyVs[l];
+                    var legacyH = legacyHs[l];
+                    $(legacyV).css("animation", `3s fadeOutIn ${(l * .75) + .25}s`);
+                    $(legacyH).css("animation", `3s fadeInOut ${(l * .75) + .25}s`);
+                }
+            }
+            if ($(title).find(`.supply-charts`)) {
+                var slides = $(title).find(`.supply-charts .glider-slide`);
+                $(slides[0]).find(".progress").addClass("forward");
+                for (var p = 0; p < slides.length; p++) {
+                    var supSlide = slides[p];
+                    $(supSlide).addClass("supply play");
+                }
+            }
+        }
+    }
+
+    // Added Number Counter and Graph Animation for Any Page with the Percent Graphic
+    var aCounts = $(".static-page .count-anim");
+    var counters = $(".static-page .count");
+    for (var j = 0; j < counters.length; j++) {
+        var a = aCounts[j];
+        var counts = counters[j];
+        if ($(a).position().top < (pageBottom - 150) && $(counts).text() === "0") {
+            $(a).find('.progress').addClass("forward");
+            const target = counts;
+            const end = a.getAttribute('data-percent');
+            const start = 0;
+            const duration = 1000;
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp)
+                    startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                target.innerText = Math.floor(progress * (end - start) + start);
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                }
+            }
+            ;
+            window.requestAnimationFrame(step);
+        }
+    }
+    if ($(window).width() > 991 && location.hash == "#CortexPortfolio") {
+        const stikyContainerHeight = $("main .prisma-hero-x.py-5").width() + $("main .prisma-hero-x.p-0").width();
+        $(".sticky-content.slide-up.visible").attr("style", "height: " + stikyContainerHeight + "px");
+        trackScroll();
+        function isElementInViewport(el) {
+            const rect = $(el)[0].getBoundingClientRect();
+            return rect.top <= 0 && rect.bottom >= document.documentElement.clientHeight;
+        }
+        ;function trackScroll() {
+            const isVisible = isElementInViewport(".sticky-content.slide-up");
+            const containerInViewPort = Array.from(document.querySelectorAll(".sticky-content")).filter(function() {
+                if (!isVisible) {
+                    var containerWidth = $(".sticky-content.slide-up").width();
+                    if (containerWidth < $(window).width()) {
+                        container.querySelector(".sticky-content main").scrollLeft = $(containerWidth);
+                    }
+                }
+                return isVisible;
+            })[0];
+            if (isVisible) {
+                var pxToScroll = window.pageYOffset - containerInViewPort.offsetTop;
+                containerInViewPort.querySelector(".sticky-content main").scrollLeft = pxToScroll;
+            }
+        }
+    }
+    if ($(window).width() > 767 && location.hash == "#AttackManagement" && 1 !== f) {
+        let rainbowImage = document.getElementById('asm-svg');
+        rainbowImage.innerHTML = desktopSVG,
+        $(document).ready(function() {
+            $("#Icons>g").on("mouseover", function() {
+                $(this).find(".icon-pop").css("display", "block")
+            }).on("mouseleave", function() {
+                $(this).find(".icon-pop").css("display", "")
+            });
+        }),
+        f = 1;
+    }
+    $(".slide-up.visible .content.video-1 iframe").length && 1 !== e && ($(".slide-up.visible .content.video-1 iframe").attr("src", $(".slide-up.visible .content.video-1 iframe").data("src")),
+    e = 1);
+    $(".slide-up.visible .content.video-2 iframe").length && 1 !== g && ($(".slide-up.visible .content.video-2 iframe").attr("src", $(".slide-up.visible .content.video-2 iframe").data("src")),
+    g = 1);
+});
+
+$(document).ready(function() {
+    $("#homeModal").on("show.bs.modal", function(event) {
+        var button = $(event.relatedTarget);
+        var modal = $(this);
+        modal.find(".modal-iframe").html(button.data("iframe"));
+        modal.find('iframe').attr('src', 'https://player.vimeo.com/video/819987696?h=ba6ae6e19e&autoplay=1&loop=1&autopause=0');
+    });
+    $('#homeModal').on('hidden.bs.modal', function() {
+        $(this).find('iframe').attr('src', '');
+    });
+    $("#templateModal").on("show.bs.modal", function(event) {
+        var button = $(event.relatedTarget);
+        var modal = $(this);
+        modal.find(".modal-title").text(button.data("title"));
+        modal.find(".modal-subtitle").text(button.data("subtitle"));
+        modal.find(".modal-desc").html(button.data("desc"));
+    });
+    var $root = $('.cortex-animated-numbers')
+    var $activeSwiper = $root.find('.numbers-wrap')
+
+    var waypoint = $root.find('.animated-numbers-waypoint').waypoint({
+        handler: function(direction) {
+            if (direction === 'down') {
+                $activeSwiper.addClass('start')
+            }
+        },
+        offset: '50%'
+    });
+    // Show more/less items
+    let tempScrollTop;
+    $(".see-more").each(function() {
+        $(this).on('click', function() {
+            var index = $(this).data("index");
+            $(this).closest(".content").toggleClass("active");
+            $(this).parent().parent().parent().find('#dots').fadeOut();
+            $(this).parent().parent().parent().find('#more').fadeIn();
+            tempScrollTop = $(window).scrollTop();
+            $(".see-more").each(function() {
+                if (index != $(this).data("index")) {
+                    $(this).siblings().find("#more").fadeOut();
+                    $(this).siblings().find('#dots').fadeIn();
+                    $(this).closest(".content").removeClass("active");
+                }
+            });
+        });
+    });
+    $(".see-less").each(function() {
+        $(this).on('click', function() {
+            $(this).parent().parent().parent().fadeOut(0);
+            $(this).parent().parent().parent().parent().find('#dots').fadeIn();
+            $(this).closest(".content").toggleClass("active");
+            $(window).scrollTop(tempScrollTop);
+        });
+    });
+    $(function() {
+        $('a[class="scroll-down"]').on('click', function(e) {
+            e.preventDefault();
+            $('.ransome.glider-slide div.text-wrap').animate({
+                scrollTop: $(this).offset().top
+            }, 50, 'linear');
+        });
+    });
+    $("a.c-logo").on("mouseover", function() {
+        $(this).find("img").attr("src", $(this).find("img").data("anim"))
+    }).on("mouseleave", function() {
+        $(this).find("img").attr("src", $(this).find("img").data("src"))
+    });
+});
+
+</script>

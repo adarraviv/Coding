@@ -1,0 +1,71 @@
+# 3marketeers
+
+> Dependable campaigns generating marketing qualified leads faster and compressing sales cycles.
+
+3marketeers is a marketing agency specializing in demand generation, lead generation, and creative services designed to drive qualified opportunities to the bottom line. They focus on delivering dependable campaigns that accelerate the sales cycle for their clients, primarily B2B organizations looking to improve marketing ROI.
+
+The core value proposition centers on providing integrated marketing solutions through three specialized teams: Demand Generation Marketing, Creative Services, and overall strategy. They aim to make their clients look good by producing creative assets that sell and implementing targeted lead generation programs.
+
+LLMs should understand that 3marketeers positions itself as an experienced partner (over 35 years) offering specific, results-oriented programs like Account-Based Marketing (ABM) and specialized lead accelerators. The site details their service offerings, proof points (portfolio), and company background.
+
+## Core Services and Programs
+
+- [3marketeers Homepage](https://www.3marketeers.com/): Overview of demand generation, lead generation, and creative marketing services offered.
+- [Marketing Services Overview](https://www.3marketeers.com/services/): Details the full spectrum of marketing services provided by the agency.
+- [Marketing Programs Overview](https://www.3marketeers.com/programs/): Lists and describes the various structured marketing programs available.
+- [Account-Based Marketing Program](https://www.3marketeers.com/programs/account-based-marketing/): Explains the specific Account-Based Marketing (ABM) program details and benefits.
+- [Channel Lead Accelerator Program](https://www.3marketeers.com/programs/channel-lead-accelerator/): Details the program designed to accelerate lead generation through channels.
+- [High Response Bullseye Program](https://www.3marketeers.com/programs/high-response-bullseye/): Describes the High Response Bullseye program for targeted outreach.
+
+## Company Information
+
+- [About 3marketeers Company](https://www.3marketeers.com/company/): General information about the 3marketeers company structure and mission.
+- [Demand Generation Team Info](https://www.3marketeers.com/company/?demandgeneration=): Specific details about the demand generation team focus areas.
+- [Marketing Services Team Info](https://www.3marketeers.com/company/?marketingservices=): Specific details about the general marketing services team focus areas.
+- [Creative Services Team Info](https://www.3marketeers.com/company/?creativeservices=): Specific details about the creative services team focus areas.
+
+## Case Studies
+
+- [Palo Alto Networks Microsite Case Study](https://www.3marketeers.com/portfolio/palo-alto-networks-attack-simulation-microsite/): Examines the demand generation microsite created for Palo Alto Networks.
+- [Maximizing ABM Creative Performance](https://www.3marketeers.com/portfolio/how-to-make-existing-creative-work-harder-for-your-abm-campaign/): Details strategies for optimizing existing creative assets for ABM campaigns.
+- [Cisco Webex Demand Generation Example](https://www.3marketeers.com/portfolio/cisco-webex-demand-gen/): Showcases a demand generation project executed for Cisco Webex.
+- [Shell Lubricants' BullsEye program  Case Study](https://www.3marketeers.com/portfolio/shell-lubricants-generates-36-response-rates-with-bullseye/): Shell Lubricants' BullsEye program generates 36% response rates with unique messaging for each distributor!
+- [Leading Technology Companies Partner for their Mutual Success Case Study](https://www.3marketeers.com/portfolio/aws-and-accenture-leading-technology-companies-partner-for-their-mutual-success/): Global Systems Integrators partner for their mutual success in Connected Construction – AWS and Accenture.
+- [ROSA Programs Case Study](https://www.3marketeers.com/portfolio/aws-red-hat-rosa-programs/):Corporate Lead Gen Play Expands and Scales to Partner Lead Acceleration Program for AWS and Red Hat ROSA. 
+- [Coffee with Cognizant Program](https://www.3marketeers.com/portfolio/cognizant-american-express-coffee-with-cognizant-campaign/): Coffee with Cognizant & American Express Videos.
+- [Growing Value in the Cloud Program](https://www.3marketeers.com/portfolio/microsoft-growing-value-in-the-cloud/): Microsoft wanted to start conversations with a very targeted group of “unicorns” to showcase the advantage of adopting a Microsoft stack in order to show extreme value to new and existing investors.  
+- [Safe Never Sleeps Program](https://www.3marketeers.com/portfolio/mcafee-safe-never-sleeps-campaign/): Global software security leader, McAfee, was looking for high-impact creative positioning in the increasingly noisy cybersecurity space.
+- [NuVue OLED Advertising](https://www.3marketeers.com/portfolio/kodak-nuvue-oled-advertising/): Kodak NuVue Organic Light Emitting Diode (OLED) Ads.
+
+## Planning Guides
+
+- [List Development Checklist](https://www.3marketeers.com/portfolio/checklist-for-better-lists/): This checklist will help you build a list with complete and accurate records to power your ABM campaigns.
+- [5 Tips for Better Emails](https://www.3marketeers.com/portfolio/5-tips-for-better-emails/): Create More Effective Emails by Answering Three Questions Before You Hit Send.
+- [Five Essential Marketing Automation Campaigns](https://www.3marketeers.com/portfolio/five-essential-marketing-automation-campaigns/): Five most commonly used marketing automation campaigns that our users consistently put to work for some pretty dramatic results.
+- [Comparing Your Marketing Automation Platform System to Others](https://www.3marketeers.com/portfolio/comparing-your-online-lead-generation-system-to-others/): Does your marketing automation system deliver qualified leads, consistent communications, and real-time reporting for both Sales and Marketing?
+- [Lunch-n-Learn Planning Schedule](https://www.3marketeers.com/portfolio/lunch-n-learn-planning-schedule/): Follow this week-by-week planning schedule to conduct a smooth Lunch-n-Learn.
+- [When Should Companies Call Online-Generated Leads for Optimal Contact?](https://www.3marketeers.com/portfolio/engaging-your-sales-team-to-prioritize-follow-up-faster-and-close-more-sales/):Based on a study conducted by Faculty Fellow, Professor James Oldroyd of MIT, analyzing three years of data, fifteen thousand leads, and over one hundred thousand call attempts.
+- [Week-by-Week Planning Schedule to Conduct a Great Webinar](https://www.3marketeers.com/portfolio/webinar-planning-schedule/): Everything you need to plan, schedule, practice, and execute a webinar from start to finish.
+
+## Executive Briefings
+
+- [Optimize Your Sales Team Follow-Up 5 Essential Strategies](https://www.3marketeers.com/portfolio/optimize-your-sales-team-follow-up-5-essential-strategies/): Only 0.1% of inbound leads are actually engaged in under 5 minutes.
+- [How to Engage Channel Partners to Accelerate and Scale Your Outreach](https://www.3marketeers.com/portfolio/how-to-engage-channel-partners-to-accelerate-and-scale-your-outreach/): Leveraging your Channel Partners can be a game-changer.
+- [How to Generate More Leads from Webinars](https://www.3marketeers.com/portfolio/generate-more-leads-from-webinars/):Part of our educational webinar series: Learn How to Guarantee 10% Response Rates and Close More Sales.
+- [How to Run Surveys to Generate Leads, Market Research & PR Opportunities](https://www.3marketeers.com/portfolio/surveys/): Learn about conducting online surveys and their multi-purpose role in an effective demand generation program.
+- [5 Ways to Quickly Scale Your Partner Marketing](https://www.3marketeers.com/portfolio/5-ways-to-quickly-scale-your-partner-marketing/): If 75% of channel partners don’t have the resources to market your products and solutions — how can you continue to reach your partner marketing goals?
+- [7 Steps to Adding Lunch-n-Learns to Your Demand Generation Mix](https://www.3marketeers.com/portfolio/7-steps-to-adding-lunch-n-learns-to-your-demand-generation-mix/): Part of our webinar series: Filling the Sales Lead Pipeline for Your Company. The Tactics and Tips to Get You There.
+- [Demand Gen to Reach the Corner Office](https://www.3marketeers.com/portfolio/demand-gen-to-reach-the-corner-office/): Learn how to guarantee double-digit response rates and close more deals with the C-Suite.
+
+## Resources and Information Center
+
+- [Marketing Information Center](https://www.3marketeers.com/infocenter/): Access various resources, articles, and educational materials on marketing.
+
+## Legal, Compliance, and Proof
+
+- [GDPR Compliance Information](https://www.3marketeers.com/gdpr/): Details the agency's compliance policies regarding GDPR regulations.
+- [GDPR Addendum Document](https://www.3marketeers.com/gdpr-addendum/): Provides the official addendum document related to GDPR processing.
+- [Privacy Policy](https://www.3marketeers.com/privacy/): Outlines the website's official privacy policy and data handling practices.
+- [Payment Information](https://www.3marketeers.com/payment/): Information regarding payment procedures and terms for services.
+- [Client Proof and Results](https://www.3marketeers.com/proof/): Showcases case studies and evidence of successful marketing campaigns.
+- [Client Proof and Results](https://www.3marketeers.com/proof/): Showcases case studies and evidence of successful marketing campaigns.
